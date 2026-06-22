@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portafolio UX & Video - Creador Interactivo</title>
+  <!-- Tailwind CSS CDN para estilos rápidos y modernos -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts (Inter) para una tipografía de nivel premium -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Lucide Icons para iconos estéticos -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    /* Scrollbars personalizados para mantener la estética oscura */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090b;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272a;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3f3f46;
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 min-h-screen overflow-x-hidden">
+
+  <!-- 🖥️ VISTA DEL PORTAFOLIO -->
+  <main class="flex-1 min-h-screen bg-[#09090b] relative pb-20 overflow-hidden">
+
+    <!-- 🌌 Luz Ambiental Principal (Glow) -->
+    <div class="absolute top-[-10%] left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-r from-violet-600/20 to-cyan-500/20 blur-[120px] rounded-[100%] pointer-events-none z-0"></div>
+
+    <!-- Contenedor del Contenido Principal -->
+    <div class="max-w-4xl mx-auto px-6 pt-16 md:pt-24 space-y-20 relative z-10">
+      
+      <!-- HERO SECTION -->
+      <section class="text-center md:text-left space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 bg-violet-500/10 text-violet-400 rounded-full border border-violet-500/20 text-xs font-semibold shadow-[0_0_15px_rgba(139,92,246,0.15)]">
+          <span class="w-2 h-2 rounded-full bg-violet-400 animate-pulse shadow-[0_0_8px_rgba(139,92,246,0.8)]"></span>
+          Conectando Narrativa & Experiencia de Usuario 🎬✨
+        </div>
+        
+        <div class="space-y-4">
+          <h1 id="live-name" class="text-5xl md:text-7xl font-extrabold tracking-tight bg-gradient-to-br from-white via-zinc-200 to-zinc-500 bg-clip-text text-transparent drop-shadow-sm">
+            Javier Ortega
+          </h1>
+          <p id="live-role" class="text-lg md:text-xl font-medium text-zinc-400">
+            Diseñador de Experiencias Visuales & Narrativa UX
+          </p>
+        </div>
+
+        <p id="live-bio" class="text-zinc-400 max-w-2xl text-base md:text-lg leading-relaxed font-light">
+          Editor audiovisual enfocado en conectar con la audiencia. Aplico técnicas de ritmo y narrativa visual para diseñar experiencias digitales interactivas, fluidas y muy intuitivas.
+        </p>
+
+        <!-- Habilidades Cruzadas (Híbrido Video + UX) con Efectos Hover -->
+        <div class="flex flex-wrap gap-3 pt-4 justify-center md:justify-start">
+          <span class="group relative px-4 py-2 bg-zinc-900/40 hover:bg-zinc-800/80 border border-zinc-800/60 hover:border-violet-500/50 text-xs font-medium rounded-xl text-zinc-300 transition-all duration-300 flex items-center gap-2 shadow-lg hover:shadow-violet-500/10 cursor-default">
+            <i data-lucide="film" class="w-4 h-4 text-violet-400 group-hover:text-cyan-400 transition-colors duration-300"></i> Narrativa Temporal
+          </span>
+          <span class="group relative px-4 py-2 bg-zinc-900/40 hover:bg-zinc-800/80 border border-zinc-800/60 hover:border-violet-500/50 text-xs font-medium rounded-xl text-zinc-300 transition-all duration-300 flex items-center gap-2 shadow-lg hover:shadow-violet-500/10 cursor-default">
+            <i data-lucide="eye" class="w-4 h-4 text-violet-400 group-hover:text-cyan-400 transition-colors duration-300"></i> Captación de Atención
+          </span>
+          <span class="group relative px-4 py-2 bg-zinc-900/40 hover:bg-zinc-800/80 border border-zinc-800/60 hover:border-violet-500/50 text-xs font-medium rounded-xl text-zinc-300 transition-all duration-300 flex items-center gap-2 shadow-lg hover:shadow-violet-500/10 cursor-default">
+            <i data-lucide="activity" class="w-4 h-4 text-violet-400 group-hover:text-cyan-400 transition-colors duration-300"></i> Ritmo y Flujo Visual
+          </span>
+          <span class="group relative px-4 py-2 bg-zinc-900/40 hover:bg-zinc-800/80 border border-zinc-800/60 hover:border-violet-500/50 text-xs font-medium rounded-xl text-zinc-300 transition-all duration-300 flex items-center gap-2 shadow-lg hover:shadow-violet-500/10 cursor-default">
+            <i data-lucide="layout" class="w-4 h-4 text-violet-400 group-hover:text-cyan-400 transition-colors duration-300"></i> Arquitectura de Información
+          </span>
+        </div>
+      </section>
+
+      <!-- SECCIÓN CASOS DE ESTUDIO: VIDEOS -->
+      <section class="space-y-8 relative">
+        <!-- 🌌 Luz Ambiental Secundaria -->
+        <div class="absolute top-1/2 left-0 w-[500px] h-[500px] bg-violet-600/10 blur-[150px] rounded-full pointer-events-none z-0"></div>
+
+        <div class="space-y-2 relative z-10">
+          <h2 class="text-2xl font-bold text-white tracking-tight flex items-center gap-2 justify-center md:justify-start">
+            <i data-lucide="clapperboard" class="w-6 h-6 text-violet-500"></i> Casos de Estudio: Video (UX Temporal)
+          </h2>
+          <p class="text-sm text-zinc-400 text-center md:text-left">Cómo aplico la empatía con la audiencia en la edición audiovisual para asegurar un consumo fluido.</p>
+        </div>
+
+        <div class="grid grid-cols-1 gap-8 relative z-10">
+          
+          <!-- Caso Video 1 (Acento Violeta) -->
+          <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-2xl overflow-hidden hover:border-violet-500/30 transition-all duration-500 group flex flex-col md:flex-row shadow-2xl hover:shadow-[0_20px_40px_-15px_rgba(139,92,246,0.15)]">
+            <!-- Reproductor de YouTube -->
+            <div class="w-full md:w-[45%] bg-black relative aspect-video md:aspect-auto min-h-[250px] border-b md:border-b-0 md:border-r border-zinc-800/50">
+              <iframe id="live-v1-iframe" class="absolute inset-0 w-full h-full" src="https://www.youtube.com/embed/Mkk8HLjR-OE" allowfullscreen></iframe>
+            </div>
+            <!-- Explicación UX -->
+            <div class="p-6 md:p-8 flex-1 flex flex-col justify-between space-y-4">
+              <div class="space-y-3">
+                <span class="inline-block px-3 py-1 bg-violet-500/10 text-violet-400 text-xs font-semibold rounded-full border border-violet-500/20">Captación & Branding</span>
+                <h3 id="live-v1-title" class="text-xl font-bold text-white leading-snug group-hover:text-violet-100 transition-colors">Intro Podcast: Radar Inmobiliario</h3>
+                <ul class="space-y-3 pt-2">
+                  <li class="flex items-start gap-3 text-sm text-zinc-400">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-violet-400 group-hover:text-cyan-400 transition-colors shrink-0 mt-0.5"></i>
+                    <span id="live-v1-b1">Estrategia Visual (Hook): Diseño de una introducción dinámica de alto impacto para captar y asegurar la atención de la audiencia en los primeros segundos.</span>
+                  </li>
+                  <li class="flex items-start gap-3 text-sm text-zinc-400">
+                    <i data-lucide="eye" class="w-4 h-4 text-violet-400 group-hover:text-cyan-400 transition-colors shrink-0 mt-0.5"></i>
+                    <span id="live-v1-b2">Construcción de Marca: Sincronización precisa entre el ritmo visual y los elementos gráficos para establecer un tono inmersivo y profesional para el sector.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Caso Video 2 (Acento Cian) -->
+          <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-2xl overflow-hidden hover:border-cyan-500/30 transition-all duration-500 group flex flex-col md:flex-row shadow-2xl hover:shadow-[0_20px_40px_-15px_rgba(6,182,212,0.15)]">
+            <!-- Reproductor de YouTube -->
+            <div class="w-full md:w-[45%] bg-black relative aspect-video md:aspect-auto min-h-[250px] border-b md:border-b-0 md:border-r border-zinc-800/50">
+              <iframe id="live-v2-iframe" class="absolute inset-0 w-full h-full" src="https://www.youtube.com/embed/4dbrGWz7nNw" allowfullscreen></iframe>
+            </div>
+            <!-- Explicación UX -->
+            <div class="p-6 md:p-8 flex-1 flex flex-col justify-between space-y-4">
+              <div class="space-y-3">
+                <span class="inline-block px-3 py-1 bg-cyan-500/10 text-cyan-400 text-xs font-semibold rounded-full border border-cyan-500/20">Autoridad & Confianza</span>
+                <h3 id="live-v2-title" class="text-xl font-bold text-white leading-snug group-hover:text-cyan-100 transition-colors">Video Corporativo: Pre-Webinar & Presentación</h3>
+                <ul class="space-y-3 pt-2">
+                  <li class="flex items-start gap-3 text-sm text-zinc-400">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-cyan-400 group-hover:text-violet-400 transition-colors shrink-0 mt-0.5"></i>
+                    <span id="live-v2-b1">Construcción de Autoridad: Edición diseñada para posicionar al orador como un experto confiable, generando un clima de anticipación y seguridad en la audiencia antes del evento.</span>
+                  </li>
+                  <li class="flex items-start gap-3 text-sm text-zinc-400">
+                    <i data-lucide="users" class="w-4 h-4 text-cyan-400 group-hover:text-violet-400 transition-colors shrink-0 mt-0.5"></i>
+                    <span id="live-v2-b2">Conexión Emocional (Warm-up): Uso del ritmo y la narrativa visual para humanizar al presentador, creando un vínculo previo que aumenta el entusiasmo y la receptividad del espectador.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECCIÓN CASO DE ESTUDIO: WEB SANDER RENOVATIONS -->
+      <section class="space-y-8">
+        <div class="space-y-2">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <h2 class="text-2xl font-bold text-white tracking-tight flex items-center gap-2 justify-center md:justify-start">
+              <i data-lucide="laptop" class="w-6 h-6 text-emerald-500"></i> Diseño de Producto: Sander Renovations
+            </h2>
+            <a id="live-sander-btn-link" href="https://sanderrenovations.com" target="_blank" class="text-xs bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 hover:border-zinc-700 px-3 py-1.5 rounded-lg text-zinc-300 font-semibold flex items-center justify-center gap-1.5 transition-all w-full md:w-fit">
+              Ver Web Completa <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+          <p id="live-sander-desc" class="text-sm text-zinc-400 max-w-3xl leading-relaxed text-center md:text-left">
+            Conceptualización del flujo de confianza del cliente de extremo a extremo. Transformamos la presencia digital de un servicio técnico de remodelación residencial en un canal interactivo centrado en el usuario, utilizando comparadores visuales impactantes de 'antes y después' y llamados a la acción claros que eliminan la fricción de contacto. ✨🏡🔨
+          </p>
+        </div>
+
+        <!-- Simulador de Navegador con iFrame Interactivo -->
+        <div class="relative bg-[#0c0c0e] border border-zinc-800/60 rounded-[2rem] p-4 md:p-10 lg:p-14 flex items-center justify-center overflow-hidden">
+          
+          <!-- Fondo decorativo (patrón de cuadrícula tenue) -->
+          <div class="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:32px_32px]"></div>
+
+          <!-- Texto Vertical Izquierdo -->
+          <div class="absolute left-4 lg:left-6 top-0 bottom-0 hidden md:flex items-center justify-center pointer-events-none">
+            <p class="text-[10px] md:text-xs uppercase tracking-[0.4em] text-zinc-600 font-semibold" style="writing-mode: vertical-rl; transform: rotate(180deg);">
+              Diseño de Producto
+            </p>
+          </div>
+
+          <!-- Texto Vertical Derecho -->
+          <div class="absolute right-4 lg:right-6 top-0 bottom-0 hidden md:flex items-center justify-center pointer-events-none">
+            <p class="text-[10px] md:text-xs uppercase tracking-[0.4em] text-zinc-600 font-semibold" style="writing-mode: vertical-rl; transform: rotate(180deg);">
+              Sander Renovations
+            </p>
+          </div>
+
+          <!-- Contenedor del Navegador (Más pequeño y con sombra) -->
+          <div class="relative z-10 w-full max-w-[800px] bg-zinc-900 border border-zinc-700/50 rounded-xl overflow-hidden shadow-[0_20px_50px_-12px_rgba(0,0,0,0.8)] transition-all duration-500 hover:scale-[1.01] hover:shadow-[0_30px_60px_-15px_rgba(16,185,129,0.08)]">
+            <!-- Cabecera del Navegador (Mockup) -->
+            <div class="bg-zinc-900/90 border-b border-zinc-800/60 px-4 py-3 flex items-center gap-2">
+              <div class="flex gap-1.5">
+                <span class="w-3 h-3 rounded-full bg-[#ff5f56]"></span>
+                <span class="w-3 h-3 rounded-full bg-[#ffbd2e]"></span>
+                <span class="w-3 h-3 rounded-full bg-[#27c93f]"></span>
+              </div>
+              <div class="flex-1 max-w-md mx-auto bg-zinc-950 border border-zinc-800 rounded-lg py-1 px-4 text-xs text-zinc-500 flex items-center gap-2">
+                <i data-lucide="lock" class="w-3 h-3 text-emerald-500"></i>
+                <span id="live-sander-address" class="truncate">https://sanderrenovations.com</span>
+              </div>
+            </div>
+            
+            <!-- Contenedor del Iframe interactivo (Sander Renovations) -->
+            <div class="relative w-full overflow-hidden bg-zinc-950">
+              <!-- Iframe para pantallas medianas/grandes -->
+              <div class="hidden md:block">
+                <iframe id="live-sander-iframe" src="https://sanderrenovations.com" class="w-full h-[450px] border-none" title="Sander Renovations Preview"></iframe>
+              </div>
+
+              <!-- Fallback inteligente en dispositivos móviles -->
+              <div class="md:hidden flex flex-col items-center justify-center text-center p-8 space-y-4">
+                <div class="w-16 h-16 rounded-full bg-emerald-500/10 flex items-center justify-center text-emerald-400">
+                  <i data-lucide="smartphone" class="w-8 h-8"></i>
+                </div>
+                <div class="space-y-1.5">
+                  <h4 class="font-bold text-white text-base">Diseño Adaptable (Responsive)</h4>
+                  <p class="text-xs text-zinc-400 max-w-xs mx-auto">Para una navegación perfecta en móvil, te invitamos a abrir la web directamente en tu navegador habitual.</p>
+                </div>
+                <a id="live-sander-btn-link-mobile" href="https://sanderrenovations.com" target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs px-4 py-2 rounded-lg transition-all flex items-center gap-1.5 shadow-md shadow-emerald-500/10">
+                  Visitar Sitio en Vivo <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN CONTACTO -->
+      <section class="border-t border-zinc-900 pt-16 text-center space-y-6">
+        <h2 class="text-2xl font-bold text-white">¿Hablamos sobre cómo elevar tu producto? 🚀</h2>
+        <p class="text-zinc-400 max-w-md mx-auto text-sm leading-relaxed">
+          Estoy entusiasmado por aplicar mi perspectiva visual dinámica, retención de atención y diseño de interfaces en equipos de diseño y desarrollo web. ¡Hagamos cosas asombrosas!
+        </p>
+        <div class="flex justify-center gap-4">
+          <a href="mailto:tuemail@ejemplo.com" class="bg-white hover:bg-zinc-200 text-black font-semibold text-sm px-6 py-3 rounded-xl transition-all flex items-center gap-2">
+            <i data-lucide="mail" class="w-4 h-4"></i> Enviar Mensaje
+          </a>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-20 py-8 border-t border-zinc-900/50 text-center text-zinc-600 text-xs">
+      <p>© 2026 | Desarrollado con mentalidad analítica y UX Storytelling.</p>
+    </footer>
+
+  </main>
+
+  <!-- ⚙️ LÓGICA DE INICIALIZACIÓN -->
+  <script>
+    // Inicialización de los iconos
+    window.onload = function() {
+      lucide.createIcons();
+    };
+  </script>
+</body>
+</html>
